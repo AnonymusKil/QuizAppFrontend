@@ -117,7 +117,7 @@ async function submitQuiz() {
   });
 
   try {
-    const res = await fetch("https://quizapp-ajc3.onrender.com/submit", {
+    const res = await fetch("https://quizapp-ajc3.onrender.com/questions/submit", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ answers })
