@@ -1,3 +1,4 @@
+/* ======= BASE STYLES ======= */
 * {
   margin: 0;
   padding: 0;
@@ -9,6 +10,10 @@ body {
   background: #f4f6f8;
   color: #222;
   min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
 }
 
 .container {
@@ -19,7 +24,7 @@ body {
 
 .card {
   background: #fff;
-  margin-top: 60px;
+  margin-top: 20px;
   padding: 30px;
   border-radius: 10px;
   box-shadow: 0 10px 25px rgba(0,0,0,0.08);
@@ -28,6 +33,7 @@ body {
 h1, h2 {
   text-align: center;
   margin-bottom: 20px;
+  font-size: 1.8rem;
 }
 
 p {
@@ -44,6 +50,7 @@ button {
   font-size: 16px;
   border-radius: 6px;
   cursor: pointer;
+  transition: background 0.3s;
 }
 
 button:hover {
@@ -56,6 +63,7 @@ input {
   margin-bottom: 15px;
   border-radius: 6px;
   border: 1px solid #ccc;
+  font-size: 1rem;
 }
 
 .option {
@@ -64,6 +72,7 @@ input {
   border-radius: 6px;
   margin-bottom: 10px;
   cursor: pointer;
+  transition: background 0.3s, color 0.3s;
 }
 
 .option:hover {
@@ -79,4 +88,44 @@ input {
   text-align: right;
   font-weight: bold;
   margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+/* ======= RESPONSIVE STYLES ======= */
+@media (max-width: 768px) {
+  .card {
+    padding: 25px;
+  }
+
+  h1, h2 {
+    font-size: 1.5rem;
+  }
+
+  button, input, .option {
+    font-size: 15px;
+    padding: 12px;
+  }
+
+  .timer {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 20px;
+  }
+
+  h1, h2 {
+    font-size: 1.3rem;
+  }
+
+  button, input, .option {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .timer {
+    font-size: 0.8rem;
+  }
 }
